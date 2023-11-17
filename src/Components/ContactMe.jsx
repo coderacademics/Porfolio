@@ -3,7 +3,7 @@ import '../CSS Styling/ContactMe.css'
 import { EmailForm } from "./EmailForm";
 import Navbar from "./Navbar";
 function ContactMe(props) {
-    return <div id="contactme" >
+    return <div className="contactme" >
         {/* <Navbar/> */}
         <h1 className="contact-me-heading">CONTACT ME</h1>
         <div className="underline-animated" style={{ marginBottom: "2em" }}>

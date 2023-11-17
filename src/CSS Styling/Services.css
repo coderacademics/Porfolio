@@ -2,8 +2,8 @@
 .services-container{
     font-family: "REM",sans-serif;
     color: #FFF;
-    height: 98vh;
-
+    min-height: 98vh;
+    max-height: fit-content;
 }
 @media screen and (max-width: 414px) and (min-width: 360px) {
     .services-container{
@@ -26,10 +26,17 @@
     flex-wrap: wrap;
     justify-content: space-around;
 }
-@media screen and (max-width: 414px) and (min-width: 360px) {
+@media screen and (max-width: 600px) and (min-width: 360px) {
     .services-ist{
         flex-direction: column;
         flex-basis: 100%;
+    }
+}
+@media screen and (max-width: 900px) and (min-width: 599px) {
+    .services-ist{
+        flex-direction: column;
+        flex-wrap: wrap;
+        flex-basis: 50%;
     }
 }
 .services{
@@ -42,12 +49,20 @@
     border-radius: 0.5em;
     position: relative;
 }
-@media screen and (max-width: 414px) and (min-width: 360px) {
+@media screen and (max-width: 600px) and (min-width: 360px) {
     .services{
         width: 90vw;
         height: fit-content;
     }
 }
+@media screen and (max-width: 900px) and (min-width: 599px) {
+    .services{
+        width: 30vw;
+        height: fit-content;
+        font-size: 85%;
+    }
+}
+
 .services:hover{
     cursor: pointer;
     margin-top: -0.3%;

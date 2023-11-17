@@ -1,6 +1,7 @@
 import React from "react";
 import '../CSS Styling/Resume.css';
 import Timeline from "./Timeline";
+import '../CSS Styling/Timeline.css';
 import Navbar from "./Navbar";
 function Resume() {
     return <div className="resume-container" id="resume">

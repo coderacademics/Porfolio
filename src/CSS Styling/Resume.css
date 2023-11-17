@@ -3,16 +3,12 @@
 .resume-container {
     font-family: "REM", sans-serif;
     color: #FFF;
-    height: 98vh;
+    min-height: 98vh;
+    max-height: fit-content;
     margin-bottom: 3em;
+    font-size: 75%;
 }
-@media screen and (max-width: 414px) and (min-width: 360px) {
-    .resume-container{
-        height: auto;
-        /* max-height: max-content; */
-        overflow: hidden;
-    }
-}
+
 .heading {
     margin-top: 3em;
 }
