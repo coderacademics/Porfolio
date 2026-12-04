@@ -58,11 +58,11 @@
   ],
   "projects": [
     {
-      "name": "Consent Management and DPDP Compliance Platform",
+      "name": "DPDP Compliance Platform",
       "period": "2026",
       "stack": ["Django", "React", "Playwright", "Celery", "Redis", "PostgreSQL", "LLM/OCR"],
-      "description": "Built components for detecting personal-data collection points, extracting privacy notices, and assessing consent requirements across websites.",
-      "details": "Integrated language detection, OCR, and AI-assisted analysis for multilingual privacy and compliance assessment."
+      "description": "Developing a platform to help assess websites against DPDP requirements. The work includes crawling sites, identifying personal-data collection points, analyzing privacy notices and consent needs, supporting multilingual assessment, and discovering personal data across databases.",
+      "details": "Integrates language detection, OCR, and AI-assisted analysis for multilingual DPDP compliance assessment."
     },
     {
       "name": "Plant Disease Prediction System",

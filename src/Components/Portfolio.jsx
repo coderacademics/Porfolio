@@ -71,7 +71,7 @@ function Portfolio() {
       <section className="portfolio-hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow hero-eyebrow"><span className="status-dot" /> {resume.location} · Full-stack · Privacy engineering</p>
-          <h1>Engineering useful things for a <em>more thoughtful</em> web.</h1>
+          <h1>Curious about <em>computer science</em>—from its foundations to what we can build with it.</h1>
           <p className="hero-role">{resume.role}</p>
           <p className="hero-summary">{resume.summary}</p>
           <div className="hero-actions">
@@ -95,8 +95,8 @@ function Portfolio() {
 
       <section className="intro-band reveal" id="about">
         <div className="intro-label"><span className="section-number">01</span><p className="eyebrow">A little about me</p></div>
-        <p className="intro-statement">I work across <em>backend systems</em>, product interfaces, and automation to make complex ideas easier to use.</p>
-        <p className="intro-aside">My recent work sits at the intersection of public-interest technology, privacy engineering, and applied AI.</p>
+        <p className="intro-statement">I’m a Project Engineer at C-DAC Kolkata and a full-stack developer working across <em>privacy platforms</em>, backend systems, and automation.</p>
+        <p className="intro-aside">My current work focuses on DPDP compliance—website analysis, privacy-notice review, multilingual processing, and personal-data discovery. I enjoy turning complex requirements into useful tools with Django, React, and data-processing systems.</p>
       </section>
 
       <section className="portfolio-section work-section" id="work">
