@@ -3,7 +3,7 @@ import '../CSS Styling/AboutMe.css';
 import coding from '../pictures/coding.jpg';
 import Navbar from "./Navbar";
 function AboutMe() {
-    const pdfUrl = process.env.PUBLIC_URL + '/myResume.pdf';
+    const pdfUrl = `${import.meta.env.BASE_URL}myResume.pdf`;
     return <>
         {/* <Navbar/> */}
         <div className="about-me-container" id="aboutme">

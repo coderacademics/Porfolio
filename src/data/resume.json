@@ -1,0 +1,103 @@
+{
+  "name": "Saikat Mohanta",
+  "role": "Project Engineer · Full-stack Developer",
+  "location": "Kolkata, India",
+  "email": "saikatmohanta43434@gmail.com",
+  "github": "https://github.com/coderacademics",
+  "linkedin": "https://www.linkedin.com/in/saikat-mohanta43434",
+  "summary": "Full-stack developer and Project Engineer with experience in government and research-oriented technology projects. I build backend systems, web platforms, and automation using Node.js, Express.js, Django, Celery, and Redis, with hands-on work in DPDP compliance, agentic AI tools, website analysis, and database PII discovery.",
+  "experience": [
+    {
+      "role": "Project Engineer",
+      "organization": "C-DAC Kolkata",
+      "period": "Apr 2026 — Present",
+      "focus": "DPDP Compliance Platform · Full-stack development",
+      "highlights": [
+        "Developing a full-stack DPDP compliance platform and agentic AI tools for privacy auditing, consent management, PII discovery, and compliance workflows.",
+        "Building Django backend services with Celery, Redis, REST APIs, and asynchronous processing alongside React interfaces.",
+        "Working on website crawling, consent and notice analysis, multilingual processing, and database PII scanning across PostgreSQL, MySQL, and MongoDB."
+      ]
+    },
+    {
+      "role": "Computer Analyst",
+      "organization": "CID West Bengal",
+      "period": "Nov 2025 — Mar 2026",
+      "focus": "Backend development · Case classification automation",
+      "highlights": [
+        "Developed backend components using Node.js and Express.js for case-related applications and data-processing workflows.",
+        "Built a Python automation tool to classify case types by analyzing case gist and relevant legal section numbers, then packaged it as a standalone Windows executable for operational use."
+      ]
+    },
+    {
+      "role": "GATE Content Support",
+      "organization": "Knowledge Gate",
+      "period": "Sep 2025 — Nov 2025",
+      "focus": "Part-time · CSE GATE doubt support",
+      "highlights": [
+        "Provided technical doubt-solving support to GATE CSE aspirants across programming, data structures, algorithms, and core computer-science topics."
+      ]
+    },
+    {
+      "role": "Full-stack Developer Intern",
+      "organization": "FinnoAQ Pvt. Ltd.",
+      "period": "Dec 2023 — Mar 2024",
+      "focus": "MERN stack · FinnoFarms e-commerce platform",
+      "highlights": [
+        "Developed an e-commerce website that enabled direct online sales of farm products to customers."
+      ]
+    },
+    {
+      "role": "Technical Content Writer Intern",
+      "organization": "GeeksforGeeks",
+      "period": "2021 — 2022",
+      "focus": "Technical and science content",
+      "highlights": [
+        "Published 78 technical and science articles covering programming and computer-science topics."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "DPDP Compliance Platform",
+      "period": "2026",
+      "stack": ["Django", "React", "Playwright", "Celery", "Redis", "PostgreSQL", "LLM/OCR"],
+      "description": "Developing a platform to help assess websites against DPDP requirements. The work includes crawling sites, identifying personal-data collection points, analyzing privacy notices and consent needs, supporting multilingual assessment, and discovering personal data across databases.",
+      "details": "Integrates language detection, OCR, and AI-assisted analysis for multilingual DPDP compliance assessment."
+    },
+    {
+      "name": "Plant Disease Prediction System",
+      "period": "Jan 2025 — Apr 2025",
+      "stack": ["Image processing", "CNN", "TensorFlow", "Keras"],
+      "description": "Built a multi-class plant disease classifier using leaf images and image preprocessing."
+    },
+    {
+      "name": "DeepFake Video Detection System",
+      "period": "Apr 2025 — Jun 2025",
+      "stack": ["Dlib", "CNN", "TensorFlow", "Keras", "Streamlit"],
+      "description": "Developed a Streamlit tool using facial-region extraction and CNN classification to distinguish real from fake videos."
+    }
+  ],
+  "skills": [
+    {"group": "Languages", "items": ["C", "C++", "Java", "JavaScript", "Python", "SQL", "HTML", "CSS"]},
+    {"group": "Frameworks & libraries", "items": ["React", "Node.js", "Express.js", "Django", "FastAPI", "TensorFlow", "Keras", "Bootstrap", "Tailwind CSS", "NumPy", "OpenCV"]},
+    {"group": "Data & tools", "items": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Celery", "Playwright", "Git", "Docker"]}
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications",
+      "institution": "Maulana Abul Kalam Azad University of Technology",
+      "period": "Oct 2023 — Jul 2025",
+      "result": "SGPA: 9.28 / 10.0"
+    },
+    {
+      "degree": "B.Sc. Computer Science",
+      "institution": "Scottish Church College, Calcutta University",
+      "period": "Jun 2023",
+      "result": "CGPA: 8.858 / 10.0"
+    }
+  ],
+  "achievements": [
+    {"name": "UGC NET — JRF, Assistant Professor and PhD", "period": "Dec 2024", "detail": "198 / 300 marks"},
+    {"name": "GATE", "period": "Feb 2025", "detail": "Score 496 · AIR 7171 (General)"}
+  ]
+}
