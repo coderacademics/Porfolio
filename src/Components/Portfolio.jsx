@@ -73,7 +73,7 @@ function Portfolio() {
       <section className="portfolio-hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow hero-eyebrow"><span className="status-dot" /> {resume.location} · Full-stack · Privacy engineering</p>
-          <h1>Curious about <em>computer science</em>—from its foundations to what we can build with it.</h1>
+          <h1>Thinking in <em>algorithms.</em> Building in code.</h1>
           <p className="hero-role">{resume.role}</p>
           <p className="hero-summary">{resume.summary}</p>
           <div className="hero-actions">
