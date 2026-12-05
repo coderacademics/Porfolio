@@ -261,11 +261,59 @@ a { color: inherit; }
 .back-to-top:hover { background: var(--portfolio-accent); color: #171b13; }
 .back-to-top:focus-visible { outline: 2px solid var(--portfolio-text); outline-offset: 4px; }
 
+.mobile-menu-toggle { display: none; }
+
 @media (max-width: 850px) {
   .hero-summary, .intro-aside, .section-note, .project-content p,
   .education-item p, .achievement-item p { font-size: 15px; }
   .experience-main li { font-size: 15px; }
   .wordmark span { font-size: 10px; }
+}
+
+/* Phone and narrow tablet layout: stack content and use a slide-out navigation. */
+@media (max-width: 850px) {
+  .portfolio-header { z-index: 30; }
+  .mobile-menu-toggle { display: flex; flex-direction: column; justify-content: center; gap: 6px; width: 46px; height: 46px; padding: 10px; border: 1px solid var(--portfolio-line); border-radius: 3px; background: var(--portfolio-panel); color: var(--portfolio-text); cursor: pointer; }
+  .mobile-menu-toggle span { display: block; height: 2px; width: 100%; background: currentColor; transition: transform .2s ease, opacity .2s ease; }
+  .portfolio-header.menu-open .mobile-menu-toggle span:first-child { transform: translateY(8px) rotate(45deg); }
+  .portfolio-header.menu-open .mobile-menu-toggle span:nth-child(2) { opacity: 0; }
+  .portfolio-header.menu-open .mobile-menu-toggle span:last-child { transform: translateY(-8px) rotate(-45deg); }
+  .portfolio-header nav { position: fixed; inset: 0 0 0 auto; z-index: -1; width: min(82vw, 340px); height: 100dvh; padding: 110px 30px 35px; display: flex; flex-direction: column; align-items: stretch; gap: 0; background: #171b17; border-left: 1px solid var(--portfolio-line); box-shadow: -20px 0 50px rgba(0,0,0,.35); transform: translateX(105%); visibility: hidden; transition: transform .25s ease, visibility .25s ease; }
+  .portfolio-header.menu-open nav { transform: translateX(0); visibility: visible; }
+  .portfolio-header nav a, .portfolio-header nav a:nth-child(2), .portfolio-header nav a:nth-child(3) { display: block; padding: 18px 0; border-bottom: 1px solid var(--portfolio-line); font-size: 18px; }
+  .portfolio-section-heading { grid-template-columns: 34px 1fr; }
+  .portfolio-section-heading .section-note { grid-column: 2; margin-top: 0; max-width: none; font-size: 16px; }
+  .project-grid { grid-template-columns: 1fr; gap: 18px; }
+  .project-card, .project-card-1 { display: flex; flex-direction: column; }
+  .project-art, .project-card-1 .project-art { min-height: clamp(230px, 56vw, 340px); margin: 16px 18px 0; order: 1; }
+  .project-content, .project-card-1 .project-content { padding: 24px 22px 26px; order: 2; }
+  .project-content h3 { font-size: clamp(23px, 5vw, 28px); }
+  .project-content p, .hero-summary, .intro-aside, .section-note, .experience-main li, .education-item p, .achievement-item p { font-size: 16px; line-height: 1.75; }
+  .tag-list span { font-size: 12px; padding: 7px 9px; }
+  .experience-heading h3 { font-size: 18px; }
+  .experience-heading time, .education-item time, .achievement-item time { font-size: 12px; }
+  .skill-group h3, .subsection-label, .project-card-top { font-size: 12px; }
+  .intro-band { grid-template-columns: 1fr; gap: 18px; }
+  .intro-aside { grid-column: auto; }
+  .skill-groups, .education-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .portfolio-shell { width: min(100% - 32px, 480px); }
+  .portfolio-header { height: 72px; }
+  .portfolio-hero { padding-top: 45px; }
+  .portfolio-hero h1 { font-size: clamp(42px, 12vw, 56px); line-height: 1.04; }
+  .hero-eyebrow { font-size: 11px; line-height: 1.6; }
+  .hero-role { font-size: 17px; }
+  .hero-links a { font-size: 12px; }
+  .portfolio-section { padding: 62px 0; }
+  .portfolio-section-heading h2 { font-size: clamp(34px, 9vw, 42px); }
+  .intro-statement { font-size: clamp(32px, 9vw, 40px); line-height: 1.12; }
+  .project-card-top { gap: 12px; font-size: 11px; }
+  .project-art, .project-card-1 .project-art { min-height: 225px; margin-inline: 12px; }
+  .experience-item { grid-template-columns: 28px minmax(0,1fr); gap: 9px; }
+  .experience-heading h3 { font-size: 17px; }
+  .footer-bottom { font-size: 11px; }
 }
 @media (max-width: 600px) {
   .portfolio-header nav a { font-size: 12px; }
@@ -286,4 +334,24 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
+}
+
+@media (max-width: 850px) {
+  .portfolio-header nav { z-index: 31; }
+  .mobile-menu-toggle { position: relative; z-index: 32; }
+  .portfolio-section-heading .section-note { font-size: 16px; }
+  .project-grid { display: grid; grid-template-columns: 1fr; }
+  .project-content p, .hero-summary, .intro-aside, .section-note,
+  .experience-main li, .education-item p, .achievement-item p { font-size: 16px; line-height: 1.75; }
+  .project-card-top, .skill-group h3, .subsection-label,
+  .education-item time, .achievement-item time { font-size: 12px; }
+  .project-content h3 { font-size: clamp(23px, 5vw, 28px); }
+  .experience-heading h3 { font-size: 18px; }
+  .tag-list span { font-size: 12px; }
+}
+@media (max-width: 480px) {
+  .hero-eyebrow { font-size: 11px; }
+  .portfolio-hero h1 { font-size: clamp(42px, 12vw, 56px); line-height: 1.04; }
+  .portfolio-section-heading h2 { font-size: clamp(34px, 9vw, 42px); }
+  .intro-statement { font-size: clamp(32px, 9vw, 40px); line-height: 1.12; }
 }

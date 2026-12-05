@@ -21,6 +21,7 @@ function SectionHeading({ number, eyebrow, title, note }) {
 
 function Portfolio() {
   const [showBackToTop, setShowBackToTop] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const projectTypes = ["Privacy engineering", "Applied computer vision", "Media forensics"];
 
   useEffect(() => {
@@ -53,16 +54,16 @@ function Portfolio() {
 
   return (
     <main className="portfolio-shell">
-      <header className="portfolio-header">
+      <header className={`portfolio-header${mobileMenuOpen ? " menu-open" : ""}`}>
         <a className="wordmark" href="#top" aria-label={`${resume.name}, home`}>
           <img src={brandMarkUrl} alt="" />
           <span>Saikat Mohanta</span>
         </a>
-        <nav aria-label="Main navigation">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
+        <button className="mobile-menu-toggle" type="button" aria-expanded={mobileMenuOpen} aria-controls="portfolio-navigation" aria-label={mobileMenuOpen ? "Close navigation" : "Open navigation"} onClick={() => setMobileMenuOpen((open) => !open)}>
+          <span /><span /><span />
+        </button>
+        <nav id="portfolio-navigation" aria-label="Main navigation">
+          {[["Work", "#work"], ["Experience", "#experience"], ["About", "#about"], ["Contact", "#contact"]].map(([label, href]) => <a key={href} href={href} onClick={() => setMobileMenuOpen(false)}>{label}</a>)}
         </nav>
         <a className="header-resume-link" href={resumeUrl} target="_blank" rel="noreferrer">
           Resume <span aria-hidden="true">↗</span>
